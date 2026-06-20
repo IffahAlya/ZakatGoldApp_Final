@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GoldZakatCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#D4AF37</item>
+        <item name="colorPrimaryDark">#AA8A2A</item>
+        <item name="colorAccent">#D4AF37</item>
+    </style>
+
+    <style name="Theme.GoldZakatCalculator" parent="Base.Theme.GoldZakatCalculator" />
+</resources>
